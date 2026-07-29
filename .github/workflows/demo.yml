@@ -1,1 +1,25 @@
-Hello
+# Name of the workflow(appears in the actions tab)
+name: Hello world workflow
+
+# Events that trigger this workflow
+
+on:
+  #  Triggers on push to a branch
+  push:
+    branches:[dev, staging]
+
+  # Allws manual triggering from the actions tab
+  workflow_dispatch:
+
+# Jobs to run
+jobs:
+  #  Job id or name
+  greet:
+    #  The type of runner to use
+    runs_on: ubuntu_latest
+
+    # Steps to execute in this job
+
+    steps:
+      _ name: say hello
+        run: echo "Hello World"
