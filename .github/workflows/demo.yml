@@ -1,5 +1,5 @@
 # Name of the workflow(appears in the actions tab)
-name: Hello world workflow
+name: Hello World workflow
 
 # Events that trigger this workflow
 
@@ -16,7 +16,7 @@ jobs:
   #  Job id or name
   greet:
     #  The type of runner to use
-    runs_on: ubuntu-latest
+    runs-on: ubuntu-latest
 
     # Steps to execute in this job
 
