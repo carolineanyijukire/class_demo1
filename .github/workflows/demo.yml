@@ -6,7 +6,7 @@ name: Hello world workflow
 on:
   #  Triggers on push to a branch
   push:
-    branches:[main]
+    branches: [main]
 
   # Allws manual triggering from the actions tab
   workflow_dispatch:
@@ -16,10 +16,10 @@ jobs:
   #  Job id or name
   greet:
     #  The type of runner to use
-    runs_on: ubuntu_latest
+    runs_on: ubuntu-latest
 
     # Steps to execute in this job
 
     steps:
-      _ name: say hello
+      - name: say hello
         run: echo "Hello World"
